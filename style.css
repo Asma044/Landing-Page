@@ -1,0 +1,138 @@
+body{
+  background-color:#1f2937;
+  color:white;
+  font-family:Roboto;
+  margin:0;
+}
+  .header{
+    font-family: roboto;
+    color:#f9faf8;
+    font-size:24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 150px;
+
+  }
+  
+  .links{
+    display:flex;
+    gap:20px;
+  }
+  .link{
+    font-size:18px;
+    color:#e5e7eb;
+  }
+  .all{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 150px;
+    gap:80px;
+  }
+  .website{
+    font-weight:900;
+    font-size:48px;
+    color:#f9faf8;
+    line-height: 1.1;
+  }
+ .all-text{
+    
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  max-width:400px;
+  align-items:flex-start;
+
+
+   
+  }
+  .sub{
+    font-size:18px;
+    color:#e5e7eb;
+  }
+ 
+  .button{
+    background:#3882f6;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:6px;
+  } 
+ .pic img{
+  flex-shrink:0;
+  width:400px;
+  height:200px;
+  object-fit:cover;
+ }
+
+.inf{
+  color:#1f2937;
+  font-weight:900;
+  text-align:center;
+  padding: 80px;
+  background:white;
+
+}
+.inf p:first-child{
+  font-size:36px;
+  font-weight:900;
+}
+.boxes{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:30px;
+}
+.box{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:150px;
+  
+}
+.quote{
+  background-color:#e5e7eb;
+  font-size:36px;
+  color:#1f2937;
+  font-weight:300;
+  display:flex;
+  padding:100px 250px;
+  font-style:italic;
+  flex-direction:column;
+
+ 
+}
+.quote p:last-child{
+   text-align:right;
+  font-weight:bold;
+}
+.inpt{
+  border:3px solid #1667ea;
+  border-radius:10px;
+  width:120px;
+  height:120px;
+  background:white;
+}
+.call{
+  background:#3882f6;
+  margin:100px 200px;
+  padding:40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-radius:10px;
+}
+.call-txt{
+  font-weight:700;
+  font-size:20px;
+}
+.subtex{
+  font-size:14px;
+  text-align:center;
+  color:#1f2937;
+}
+
+
+
+
